@@ -28,3 +28,8 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project rules
+- Site copy and editable facts (bio, handles, categories, areas, services) live in `src/data/site.ts`; routes only render them. Why: one place to update creator details.
+- Collaboration CTAs link to the Instagram DM (`ig.me`) until a dedicated contact channel is chosen. Why: no email/WhatsApp provided yet.
+- Fonts: Cormorant Garamond (display) + Manrope (body), loaded via `<link>` in `__root.tsx`. Why: Tailwind v4 cannot `@import` remote CSS.
