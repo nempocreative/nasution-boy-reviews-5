@@ -2,6 +2,7 @@ import { createFileRoute } from "@tanstack/react-router";
 import { ArrowUpRight, MapPin, Send } from "lucide-react";
 
 import heroImg from "@/assets/hero-tea-hills.webp";
+import logoNb from "@/assets/logo-nb.png.asset.json";
 import { InstagramIcon, TiktokIcon } from "@/components/social-icons";
 import { areas, categories, collabServices, profile, socials } from "@/data/site";
 
@@ -47,13 +48,19 @@ function Index() {
         </div>
 
         <div className="relative mx-auto -mt-40 max-w-2xl px-6 text-center">
-          <div className="mx-auto flex h-20 w-20 items-center justify-center rounded-full bg-ink text-ink-foreground ring-1 ring-bronze ring-offset-4 ring-offset-background">
-            <span className="font-display text-3xl">NB</span>
-          </div>
+          <img
+            src={logoNb.url}
+            alt="Logo Nasution Boy"
+            width={160}
+            height={160}
+            className="mx-auto h-40 w-40 object-contain drop-shadow-[0_2px_12px_rgba(0,0,0,0.35)]"
+          />
           <div className="mt-6">
             <Eyebrow>Content Creator · Jawa Barat</Eyebrow>
           </div>
-          <h1 className="mt-3 text-6xl leading-none sm:text-7xl">{profile.name}</h1>
+          <h1 className="mt-3 font-logo text-6xl font-bold leading-none tracking-tight sm:text-7xl">
+            {profile.name}
+          </h1>
           <p className="mx-auto mt-4 max-w-md font-display text-xl italic text-muted-foreground">
             {profile.tagline}
           </p>
