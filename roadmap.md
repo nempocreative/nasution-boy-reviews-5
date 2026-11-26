@@ -7,5 +7,6 @@
 - [x] Verifikasi tampilan font baru di preview
 - [x] Commit perubahan
 
-- [ ] Lengkapi PDF storyline Callum (bagian brief yang belum masuk)
-- [ ] Fitur pembuat storyline AI dari brief kampanye
+- [x] Lengkapi PDF storyline Callum menjadi 9 halaman: alur cerita, naskah per adegan, shot list, 2 Story, caption, dan pemetaan brief
+- [x] Ganti PDF lama di pratinjau dengan versi lengkap dan periksa semua halaman
+- [ ] Fitur pembuat storyline AI dari brief kampanye — ditunda; permintaan terbaru berfokus pada revisi PDF
