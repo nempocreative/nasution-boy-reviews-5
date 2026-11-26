@@ -1,11 +1,11 @@
 {
-  "version": 1,
   "asset_id": "a3544232-d019-4af6-8869-e5f08740fb13",
-  "project_id": "e5678744-d41c-428b-b289-5f5e914c87fe",
-  "url": "/__l5e/assets-v1/a3544232-d019-4af6-8869-e5f08740fb13/storyline-callum-v2.pdf",
-  "r2_key": "a/v1/e5678744-d41c-428b-b289-5f5e914c87fe/a3544232-d019-4af6-8869-e5f08740fb13/storyline-callum-v2.pdf",
-  "original_filename": "storyline-callum-v2.pdf",
-  "size": 395590,
   "content_type": "application/pdf",
-  "created_at": "2026-11-26T02:38:34Z"
+  "created_at": "2026-11-26T02:38:34Z",
+  "original_filename": "storyline-callum-v2.pdf",
+  "project_id": "47cd6295-e988-43c0-8ce9-61f66d22cc00",
+  "r2_key": "a/v1/47cd6295-e988-43c0-8ce9-61f66d22cc00/a3544232-d019-4af6-8869-e5f08740fb13/storyline-callum-v2.pdf",
+  "size": 395590,
+  "url": "/__l5e/assets-v1/a3544232-d019-4af6-8869-e5f08740fb13/storyline-callum-v2.pdf",
+  "version": 1
 }
