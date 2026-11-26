@@ -1,11 +1,11 @@
 {
-  "asset_id": "a3544232-d019-4af6-8869-e5f08740fb13",
-  "content_type": "application/pdf",
-  "created_at": "2026-11-26T02:38:34Z",
-  "original_filename": "storyline-callum-v2.pdf",
+  "version": 1,
+  "asset_id": "afa92735-3379-48df-9cd6-bebec2c2d052",
   "project_id": "47cd6295-e988-43c0-8ce9-61f66d22cc00",
-  "r2_key": "a/v1/47cd6295-e988-43c0-8ce9-61f66d22cc00/a3544232-d019-4af6-8869-e5f08740fb13/storyline-callum-v2.pdf",
-  "size": 395590,
-  "url": "/__l5e/assets-v1/a3544232-d019-4af6-8869-e5f08740fb13/storyline-callum-v2.pdf",
-  "version": 1
+  "url": "/__l5e/assets-v1/afa92735-3379-48df-9cd6-bebec2c2d052/Storyline_Callum_3Second_Nasution_Boy.pdf",
+  "r2_key": "a/v1/47cd6295-e988-43c0-8ce9-61f66d22cc00/afa92735-3379-48df-9cd6-bebec2c2d052/Storyline_Callum_3Second_Nasution_Boy.pdf",
+  "original_filename": "Storyline_Callum_3Second_Nasution_Boy.pdf",
+  "size": 389641,
+  "content_type": "application/pdf",
+  "created_at": "2026-11-26T03:26:23Z"
 }

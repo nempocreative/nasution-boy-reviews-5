@@ -9,10 +9,8 @@ import p4 from "@/assets/callum-page-4.webp.asset.json";
 import p5 from "@/assets/callum-page-5.webp.asset.json";
 import p6 from "@/assets/callum-page-6.webp.asset.json";
 import p7 from "@/assets/callum-page-7.webp.asset.json";
-import p8 from "@/assets/callum-page-8.webp.asset.json";
-import p9 from "@/assets/callum-page-9.webp.asset.json";
 
-const pages = [p1, p2, p3, p4, p5, p6, p7, p8, p9];
+const pages = [p1, p2, p3, p4, p5, p6, p7];
 
 export const Route = createFileRoute("/storyline-callum")({
   head: () => ({
@@ -20,7 +18,7 @@ export const Route = createFileRoute("/storyline-callum")({
       { title: "Storyline Callum x 3Second — Nasution Boy" },
       { name: "description", content: "Proposal storyline Nasution Boy untuk Callum Slip On Sandal 3Second." },
       { property: "og:title", content: "Storyline Callum x 3Second — Nasution Boy" },
-      { property: "og:description", content: "Storyline lengkap Seharian Bareng Aloy: naskah video, shot list, dan Instagram Story untuk Callum 3Second." },
+      { property: "og:description", content: "Storyline Nyari Sandal Mister Aloy: naskah video, shot list, dan Instagram Story untuk Callum 3Second." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
       { name: "robots", content: "noindex" },
@@ -39,7 +37,7 @@ function StorylinePage() {
           </Link>
           <a
             href={pdf.url}
-            download="Storyline_Callum_3Second_Nasution_Boy_v2.pdf"
+            download="Storyline_Callum_3Second_Nasution_Boy_v3.pdf"
             className="flex items-center gap-2 rounded-sm bg-bronze px-4 py-2 text-xs font-semibold uppercase tracking-[0.18em] text-bronze-foreground"
           >
             <Download className="h-4 w-4 shrink-0" /> Unduh PDF
@@ -62,7 +60,7 @@ function StorylinePage() {
         <div className="py-8 text-center">
           <p className="text-xs font-semibold uppercase tracking-[0.3em] text-bronze">Proposal Konten</p>
           <h1 className="mt-3 font-logo text-4xl font-bold leading-tight sm:text-5xl">Storyline Callum x 3Second</h1>
-          <p className="mt-2 text-sm opacity-70">"Seharian Bareng Aloy" · Versi lengkap · {pages.length} halaman</p>
+          <p className="mt-2 text-sm opacity-70">"Nyari Sandal Mister Aloy" · Versi lengkap · {pages.length} halaman</p>
           <p className="mt-1 text-xs opacity-50">Ketuk halaman untuk memperbesar</p>
         </div>
 
@@ -87,7 +85,7 @@ function StorylinePage() {
         <div className="mt-12 text-center">
           <a
             href={pdf.url}
-            download="Storyline_Callum_3Second_Nasution_Boy_v2.pdf"
+            download="Storyline_Callum_3Second_Nasution_Boy_v3.pdf"
             className="inline-flex items-center gap-2 rounded-sm bg-bronze px-6 py-3 text-xs font-semibold uppercase tracking-[0.18em] text-bronze-foreground"
           >
             <Download className="h-4 w-4 shrink-0" /> Unduh PDF lengkap
