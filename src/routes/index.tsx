@@ -1,10 +1,10 @@
 import { createFileRoute } from "@tanstack/react-router";
-import { ArrowUpRight, MapPin, Send } from "lucide-react";
+import { ArrowUpRight, Check, MapPin, Send } from "lucide-react";
 
 import heroImg from "@/assets/hero-tea-hills.webp";
 import logoNb from "@/assets/logo-nb.png.asset.json";
 import { InstagramIcon, TiktokIcon } from "@/components/social-icons";
-import { areas, categories, collabServices, profile, socials } from "@/data/site";
+import { areas, categories, collabServices, collabAdvantages, profile, socials } from "@/data/site";
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -165,6 +165,18 @@ function Index() {
                 <span className="text-xs tabular-nums text-bronze">{String(i + 1).padStart(2, "0")}</span>
                 <h3 className="mt-2 text-2xl">{s.title}</h3>
                 <p className="mt-1 text-sm leading-relaxed opacity-70">{s.description}</p>
+              </li>
+            ))}
+          </ul>
+          <h3 className="mt-14 text-center text-xs font-semibold uppercase tracking-[0.3em] text-bronze">Kenapa kerja sama dengan Nasution Boy</h3>
+          <ul className="mt-6 space-y-4">
+            {collabAdvantages.map((a) => (
+              <li key={a.title} className="flex gap-4 rounded-sm border border-ink-foreground/15 p-5">
+                <Check className="mt-1 h-5 w-5 shrink-0 text-bronze" />
+                <div>
+                  <p className="text-xl">{a.title}</p>
+                  <p className="mt-1 text-sm leading-relaxed opacity-70">{a.description}</p>
+                </div>
               </li>
             ))}
           </ul>
