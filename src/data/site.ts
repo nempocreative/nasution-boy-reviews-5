@@ -63,7 +63,7 @@ export const collabServices = [
 export const collabAdvantages = [
   { title: "Storyline siap pakai", description: "Sebelum syuting, brand dapat PDF arahan shooting per scene: hook, dialog, teks layar, sampai caption." },
   { title: "Konsep bisa request", description: "Punya ide atau brief sendiri? Konsep, hook, dan gaya video bisa disesuaikan dengan kebutuhan brand." },
-  { title: "Gaya Sunda yang akrab", description: "Bahasa santai campur Sunda yang dekat dengan penonton Jawa Barat, jadi pesan brand terasa natural." },
+  { title: "Video yang bercerita", description: "Bukan sekadar review. Penonton diajak ikut masuk ke alur usaha kamu, dari awal datang sampai merasakan produknya langsung." },
   { title: "Revisi sebelum tayang", description: "Draft video dikirim dulu untuk dicek brand. Tayang setelah disetujui." },
   { title: "Sesuai brief brand", description: "Adegan wajib, produk, dan pesan utama dari brief dicek satu per satu sebelum dikirim." },
   { title: "Datang ke lokasi", description: "Liputan langsung ke store, kafe, atau tempat wisata di seluruh Jawa Barat." },
