@@ -1,11 +1,11 @@
 {
-  "version": 1,
   "asset_id": "8ac7d376-c4ac-4c46-bd06-a3ff1c4164a1",
-  "project_id": "203af555-efc5-47ce-82b9-9f3f3e1fc1cc",
-  "url": "/__l5e/assets-v1/8ac7d376-c4ac-4c46-bd06-a3ff1c4164a1/Arahan_Shooting_Callum_Nasution_Boy.pdf",
-  "r2_key": "a/v1/203af555-efc5-47ce-82b9-9f3f3e1fc1cc/8ac7d376-c4ac-4c46-bd06-a3ff1c4164a1/Arahan_Shooting_Callum_Nasution_Boy.pdf",
-  "original_filename": "Arahan_Shooting_Callum_Nasution_Boy.pdf",
-  "size": 2355222,
   "content_type": "application/pdf",
-  "created_at": "2026-11-26T03:38:36Z"
+  "created_at": "2026-11-26T03:38:36Z",
+  "original_filename": "Arahan_Shooting_Callum_Nasution_Boy.pdf",
+  "project_id": "057510e8-a4fb-4d09-9f64-b36d2803e341",
+  "r2_key": "a/v1/057510e8-a4fb-4d09-9f64-b36d2803e341/8ac7d376-c4ac-4c46-bd06-a3ff1c4164a1/Arahan_Shooting_Callum_Nasution_Boy.pdf",
+  "size": 2355222,
+  "url": "/__l5e/assets-v1/8ac7d376-c4ac-4c46-bd06-a3ff1c4164a1/Arahan_Shooting_Callum_Nasution_Boy.pdf",
+  "version": 1
 }
