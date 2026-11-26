@@ -1,11 +1,11 @@
 {
-  "asset_id": "8e57c198-c3c4-44a6-896c-788e5c6fcfca",
-  "content_type": "image/webp",
-  "created_at": "2026-11-26T03:26:11Z",
-  "original_filename": "callum-storyline-v3-page-5.webp",
+  "version": 1,
+  "asset_id": "cc7db3db-7bc3-44d2-a0c1-80c877403a89",
   "project_id": "203af555-efc5-47ce-82b9-9f3f3e1fc1cc",
-  "r2_key": "a/v1/203af555-efc5-47ce-82b9-9f3f3e1fc1cc/8e57c198-c3c4-44a6-896c-788e5c6fcfca/callum-storyline-v3-page-5.webp",
-  "size": 63122,
-  "url": "/__l5e/assets-v1/8e57c198-c3c4-44a6-896c-788e5c6fcfca/callum-storyline-v3-page-5.webp",
-  "version": 1
+  "url": "/__l5e/assets-v1/cc7db3db-7bc3-44d2-a0c1-80c877403a89/callum-scene-page-5.webp",
+  "r2_key": "a/v1/203af555-efc5-47ce-82b9-9f3f3e1fc1cc/cc7db3db-7bc3-44d2-a0c1-80c877403a89/callum-scene-page-5.webp",
+  "original_filename": "callum-scene-page-5.webp",
+  "size": 61306,
+  "content_type": "image/webp",
+  "created_at": "2026-11-26T03:34:01Z"
 }

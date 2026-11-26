@@ -7,10 +7,8 @@ import p2 from "@/assets/callum-page-2.webp.asset.json";
 import p3 from "@/assets/callum-page-3.webp.asset.json";
 import p4 from "@/assets/callum-page-4.webp.asset.json";
 import p5 from "@/assets/callum-page-5.webp.asset.json";
-import p6 from "@/assets/callum-page-6.webp.asset.json";
-import p7 from "@/assets/callum-page-7.webp.asset.json";
 
-const pages = [p1, p2, p3, p4, p5, p6, p7];
+const pages = [p1, p2, p3, p4, p5];
 
 export const Route = createFileRoute("/storyline-callum")({
   head: () => ({
@@ -37,7 +35,7 @@ function StorylinePage() {
           </Link>
           <a
             href={pdf.url}
-            download="Storyline_Callum_3Second_Nasution_Boy_v3.pdf"
+            download="Arahan_Shooting_Callum_Nasution_Boy.pdf"
             className="flex items-center gap-2 rounded-sm bg-bronze px-4 py-2 text-xs font-semibold uppercase tracking-[0.18em] text-bronze-foreground"
           >
             <Download className="h-4 w-4 shrink-0" /> Unduh PDF
@@ -60,7 +58,7 @@ function StorylinePage() {
         <div className="py-8 text-center">
           <p className="text-xs font-semibold uppercase tracking-[0.3em] text-bronze">Proposal Konten</p>
           <h1 className="mt-3 font-logo text-4xl font-bold leading-tight sm:text-5xl">Storyline Callum x 3Second</h1>
-          <p className="mt-2 text-sm opacity-70">"Nyari Sandal Mister Aloy" · Versi lengkap · {pages.length} halaman</p>
+          <p className="mt-2 text-sm opacity-70">"Nyari Sandal Mister Aloy" · Arahan shooting per scene · {pages.length} halaman</p>
           <p className="mt-1 text-xs opacity-50">Ketuk halaman untuk memperbesar</p>
         </div>
 
@@ -85,7 +83,7 @@ function StorylinePage() {
         <div className="mt-12 text-center">
           <a
             href={pdf.url}
-            download="Storyline_Callum_3Second_Nasution_Boy_v3.pdf"
+            download="Arahan_Shooting_Callum_Nasution_Boy.pdf"
             className="inline-flex items-center gap-2 rounded-sm bg-bronze px-6 py-3 text-xs font-semibold uppercase tracking-[0.18em] text-bronze-foreground"
           >
             <Download className="h-4 w-4 shrink-0" /> Unduh PDF lengkap
