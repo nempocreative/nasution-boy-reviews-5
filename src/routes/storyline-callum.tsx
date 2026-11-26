@@ -66,7 +66,7 @@ function StorylinePage() {
           {pages.map((page, i) => (
             <section key={page.asset_id} id={`halaman-${i + 1}`} className="scroll-mt-32">
               <p className="mb-2 text-xs font-semibold uppercase tracking-[0.2em] opacity-60">
-                Halaman {i + 1} / {pages.length}
+                Bagian {i + 1}
               </p>
               <a href={page.url} target="_blank" rel="noreferrer" aria-label={`Buka halaman ${i + 1} ukuran penuh`}>
               <img
