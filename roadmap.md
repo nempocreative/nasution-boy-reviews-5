@@ -10,3 +10,5 @@
 - [x] Lengkapi PDF storyline Callum menjadi 9 halaman: alur cerita, naskah per adegan, shot list, 2 Story, caption, dan pemetaan brief
 - [x] Ganti PDF lama di pratinjau dengan versi lengkap dan periksa semua halaman
 - [ ] Fitur pembuat storyline AI dari brief kampanye — ditunda; permintaan terbaru berfokus pada revisi PDF
+- [x] Buat artifact invoice Nasution Boy untuk Biensi Fesyenindo (3Second), alamat yang diberikan, total Rp500.000, dan rekening BCA; periksa tampilan PDF
+- [x] Tampilkan invoice di pratinjau dengan tombol unduh PDF
